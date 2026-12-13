@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Mohamed Azzam
 
-<!--
-**MohamedAzzam11/MohamedAzzam11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring AI/ML Engineer and Computer and Information Science student based in Cairo, Egypt. I'm working toward a career in AI and ML, with a focus on Python, working with data, and learning how to train and evaluate models through real projects.
 
-Here are some ideas to get you started:
+## What I'm focused on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python for AI and machine learning
+- Artificial Intelligence and Machine Learning fundamentals
+- Training and evaluating models through real projects
+
+## Skills
+
+Python · Artificial Intelligence · Machine Learning · Data Structures · Object-Oriented Programming (OOP) · SQL · Git · GitHub
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/mohamed-azzam-ai1
