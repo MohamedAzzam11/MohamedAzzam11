@@ -1,16 +1,21 @@
-# Hi, I'm Mohamed Azzam
+# Hi, I'm Mohamed Azzam 👋
 
-Aspiring AI/ML Engineer and Computer and Information Science student based in Cairo, Egypt. I'm working toward a career in AI and ML, with a focus on Python, working with data, and learning how to train and evaluate models through real projects.
+**Aspiring AI/ML Engineer · Python & Machine Learning · Computer and Information Science Student**
 
-## What I'm focused on
+Cairo, Egypt · Interested in artificial intelligence, machine learning, and building models that solve real problems
 
-- Python for AI and machine learning
-- Artificial Intelligence and Machine Learning fundamentals
-- Training and evaluating models through real projects
+## About Me
 
-## Skills
+I'm a third-year Computer and Information Science student at Tanta University, with an expected graduation in 2028. I'm working toward a career in AI and ML, with a focus on Python, working with data, and learning how to train and evaluate machine learning models through real projects.
 
-Python · Artificial Intelligence · Machine Learning · Data Structures · Object-Oriented Programming (OOP) · SQL · Git · GitHub
+Alongside my studies, I completed the McKinsey.org Forward Program, where I strengthened structured problem-solving and communication — skills I believe matter as much as technical ones for building AI that solves real problems. Right now, I'm focused on turning what I learn into practical AI/ML projects and sharing my progress along the way.
+
+## Technical Skills
+
+- **Languages:** Python, SQL
+- **AI & ML:** Artificial Intelligence, Machine Learning, model training and evaluation
+- **CS Fundamentals:** Object-Oriented Programming (OOP), Data Structures & Algorithms
+- **Tools:** Git, GitHub
 
 ## Connect
 
