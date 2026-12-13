@@ -6,7 +6,7 @@ Cairo, Egypt · Interested in artificial intelligence, machine learning, and bui
 
 ## About Me
 
-I'm a third-year Computer and Information Science student at Tanta University, with an expected graduation in 2028. I'm working toward a career in AI and ML, with a focus on Python, working with data, and learning how to train and evaluate machine learning models through real projects.
+I'm a third-year Computer and Information Science student at Tanta University, expected to graduate in 2028. My main interest is machine learning — specifically how models learn from data, and how to evaluate whether they're actually working well.
 
 Alongside my studies, I completed the McKinsey.org Forward Program, where I strengthened structured problem-solving and communication — skills I believe matter as much as technical ones for building AI that solves real problems. Right now, I'm focused on turning what I learn into practical AI/ML projects and sharing my progress along the way.
 
